@@ -1978,6 +1978,25 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:reg-20270115-48709c8c6f@noizee.media
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Convert paid pro formas before Westcotts take the December VAT quarter
+DESCRIPTION:Details and figures: accounts.noizee.media (sign-in required).
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Convert paid pro formas before Westcotts take the December VAT quarter
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Convert paid pro formas before Westcotts take the December VAT quarter
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:reg-20270820-48006af049@noizee.media
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270820
