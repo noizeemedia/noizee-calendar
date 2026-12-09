@@ -6,25 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Noizee Media — deadlines
 X-WR-CALDESC:PAYE, VAT, Self Assessment and bookkeeping deadlines
 BEGIN:VEVENT
-UID:amex-202606@noizee.media
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260608
-DTEND;VALUE=DATE:20260609
-SUMMARY:Save Amex statement PDF to Desktop
-DESCRIPTION:Export this month's Amex statement (PDF) and save it so the bookkeeping stays up to date.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Save Amex statement PDF to Desktop
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Save Amex statement PDF to Desktop
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:amex-202607@noizee.media
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20260708
@@ -789,6 +770,25 @@ UID:amex-202911@noizee.media
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20291108
 DTEND;VALUE=DATE:20291109
+SUMMARY:Save Amex statement PDF to Desktop
+DESCRIPTION:Export this month's Amex statement (PDF) and save it so the bookkeeping stays up to date.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Save Amex statement PDF to Desktop
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Save Amex statement PDF to Desktop
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:amex-202912@noizee.media
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291208
+DTEND;VALUE=DATE:20291209
 SUMMARY:Save Amex statement PDF to Desktop
 DESCRIPTION:Export this month's Amex statement (PDF) and save it so the bookkeeping stays up to date.
 TRANSP:TRANSPARENT
